@@ -11,6 +11,8 @@ public class Kernel : Sys.Kernel
 {
     protected override void BeforeRun()
     {
+        Console.Clear();
+        Console.ForegroundColor = ConsoleColor.Green;
         Logo();
     }
 
@@ -41,6 +43,10 @@ public class Kernel : Sys.Kernel
         if (InputS2 == "#COMMANDS")
         {
             Coms();
+        }
+        if (InputS2 == "#SKADO")
+        {
+            Skado();
         }
     }
     public static void Logo()
@@ -105,5 +111,9 @@ public class Kernel : Sys.Kernel
 
         Console.WriteLine("\n#PowerOff: Turns off");
     }
-
+    public static void Skado()
+    {
+        Console.WriteLine("\n#Skado\n");
+    }
+    
 }
