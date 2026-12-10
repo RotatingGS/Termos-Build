@@ -71,6 +71,10 @@
               "target": "Package",
               "version": "[3.0.100, )"
             },
+            "Cosmos.Kernel": {
+              "target": "Package",
+              "version": "[3.0.*, )"
+            },
             "Cosmos.Kernel.Core.X64": {
               "target": "Package",
               "version": "[3.0.100, )"

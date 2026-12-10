@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Termos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d8ccf883811f1db266f4b2fafdca26ee79892a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d74b112ba6f4317c0b188689a2fa770a873abac8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Termos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Termos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

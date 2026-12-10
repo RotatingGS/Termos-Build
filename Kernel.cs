@@ -60,8 +60,8 @@ public class Kernel : Sys.Kernel
     }
     public static void Time()
     {
-        string H = RTC.Hour.ToString();
-        string M = RTC.Minute.ToString();
+        string H = DateTime.Now.Hour.ToString();
+        string M = DateTime.Now.Minute.ToString();
 
         string Time = H + ":" + M;
 
@@ -81,22 +81,22 @@ public class Kernel : Sys.Kernel
     public static void Clock()
     {
         Console.Clear();
-        string HC = RTC.Hour.ToString();
-        string MC = RTC.Minute.ToString();
-        string SC = RTC.Second.ToString();
+        string HC = DateTime.Now.Hour.ToString();
+        string MC = DateTime.Now.Minute.ToString();
+        string SC = DateTime.Now.Second.ToString();
 
         string Time = HC + ":" + MC;
 
         Console.WriteLine(Time);
         while (true)
         {
-            string SC2 = RTC.Second.ToString();
+            string SC2 = DateTime.Now.Second.ToString();
             if (SC != SC2)
             {
                 Console.Clear();
-                HC = RTC.Hour.ToString();
-                MC = RTC.Minute.ToString();
-                SC = RTC.Second.ToString();
+                HC = DateTime.Now.Hour.ToString();
+                MC = DateTime.Now.Minute.ToString();
+                SC = DateTime.Now.Second.ToString();
                 Time = HC + ":" + MC;
                 Console.WriteLine(Time);
             }
