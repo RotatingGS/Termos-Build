@@ -115,5 +115,5 @@ public class Kernel : Sys.Kernel
     {
         Console.WriteLine("\n#Skado\n");
     }
-    
+
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "dgSpecHash": "VU0trvHgMfs=",
-  "success": false,
+  "dgSpecHash": "P1nGdquSPpk=",
+  "success": true,
   "projectFilePath": "/workspaces/Termos-Build/Termos.csproj",
   "expectedPackageFiles": [
     "/home/codespace/.nuget/packages/cosmos.build.api/3.0.100/cosmos.build.api.3.0.100.nupkg.sha512",
@@ -32,18 +32,5 @@
     "/home/codespace/.nuget/packages/runtime.linux-x64.microsoft.dotnet.ilcompiler/10.0.14/runtime.linux-x64.microsoft.dotnet.ilcompiler.10.0.14.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.netcore.app.ref/10.0.14/microsoft.netcore.app.ref.10.0.14.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1101",
-      "level": "Error",
-      "message": "Unable to find package Cosmos.Build. No packages exist with this id in source(s): nuget.org",
-      "projectPath": "/workspaces/Termos-Build/Termos.csproj",
-      "filePath": "/workspaces/Termos-Build/Termos.csproj",
-      "libraryId": "Cosmos.Build",
-      "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
-      ]
-    }
-  ]
+  "logs": []
 }

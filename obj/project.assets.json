@@ -1959,7 +1959,6 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Cosmos.Build >= 3.0.*",
       "Cosmos.Build.Analyzer.Patcher >= 3.0.100",
       "Cosmos.Build.Asm >= 3.0.100",
       "Cosmos.Build.CC >= 3.0.100",
@@ -1967,7 +1966,6 @@
       "Cosmos.Build.Ilc >= 3.0.100",
       "Cosmos.Build.Patcher >= 3.0.100",
       "Cosmos.Kernel.Core.X64 >= 3.0.100",
-      "Cosmos.Kernel.HAL >= 3.0.*",
       "Cosmos.Kernel.HAL.X64 >= 3.0.100",
       "Cosmos.Kernel.Native.MultiArch >= 3.0.100",
       "Cosmos.Kernel.Native.X64 >= 3.0.100",
@@ -2022,10 +2020,6 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
-          "Cosmos.Build": {
-            "target": "Package",
-            "version": "[3.0.*, )"
-          },
           "Cosmos.Build.Analyzer.Patcher": {
             "target": "Package",
             "version": "[3.0.100, )"
@@ -2053,10 +2047,6 @@
           "Cosmos.Kernel.Core.X64": {
             "target": "Package",
             "version": "[3.0.100, )"
-          },
-          "Cosmos.Kernel.HAL": {
-            "target": "Package",
-            "version": "[3.0.*, )"
           },
           "Cosmos.Kernel.HAL.X64": {
             "target": "Package",
@@ -2405,17 +2395,5 @@
         "#import": []
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1101",
-      "level": "Error",
-      "message": "Unable to find package Cosmos.Build. No packages exist with this id in source(s): nuget.org",
-      "libraryId": "Cosmos.Build",
-      "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
-      ]
-    }
-  ]
+  }
 }
