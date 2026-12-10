@@ -141,6 +141,7 @@ public class Kernel : Sys.Kernel
     }
     public static void Read(string mf)
     {
+        if 
         string fileR = @"0:\" + mf;
         string rtxt = File.ReadAllText(fileR);
         Console.WriteLine(rtxt);
