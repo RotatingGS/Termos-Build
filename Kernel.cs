@@ -17,33 +17,41 @@ public class Kernel : Sys.Kernel
     protected override void Run()
     {
         string InputS = Console.ReadLine();
-		String InputS2 = InputS.ToUpper();
-		if (InputS2 == "#INFO")
-		{
-			Logo();
-		}
+        String InputS2 = InputS.ToUpper();
+        if (InputS2 == "#INFO")
+        {
+            Logo();
+        }
         if (InputS2 == "#TIME")
-		{
-			Time();
-		}
+        {
+            Time();
+        }
         if (InputS2 == "#MISSINGNO")
-		{
-			MN();
-		}
+        {
+            MN();
+        }
         if (InputS2 == "#POWEROFF")
-		{
-			Environment.Exit(0);
-		}
+        {
+            Sys.Power.Shutdown();
+        }
+        if (InputS2 == "#CLOCK")
+        {
+            Clock();
+        }
+        if (InputS2 == "#COMMANDS")
+        {
+            Coms();
+        }
     }
     public static void Logo()
-	{
-		Console.WriteLine(@" _____   ___   ___   __  __    ___    ___
+    {
+        Console.WriteLine(@" _____   ___   ___   __  __    ___    ___
 |_   _| | __| | _ \ |  \/  |  / _ \  / __|
   | |   | _|  |   / | |\/| | | (_) | \__ \
   |_|   |___| |_|_\ |_|  |_|  \___/  |___/
 ");
-		Console.WriteLine("\nTermos: Os Build 1C");
-	} 
+        Console.WriteLine("\nTermos: Os Build 1C");
+    }
     public static void Time()
     {
         string H = RTC.Hour.ToString();
@@ -54,8 +62,8 @@ public class Kernel : Sys.Kernel
         Console.WriteLine(Time);
     }
     public static void MN()
-	{
-		Console.WriteLine(@"
+    {
+        Console.WriteLine(@"
            ┌───┐
            |#  |
            |   |
@@ -63,6 +71,39 @@ public class Kernel : Sys.Kernel
        | #     |
        └───────┘
 ");
-	}
+    }
+    public static void Clock()
+    {
+        Console.Clear();
+        string HC = RTC.Hour.ToString();
+        string MC = RTC.Minute.ToString();
+        string SC = RTC.Second.ToString();
+
+        string Time = H + ":" + M;
+
+        Console.WriteLine(Time);
+        while (true)
+        {
+            string SC2 = currentSecond.ToString();
+            if (SC != SC2)
+            {
+                Console.Clear();
+                HC = RTC.Hour.ToString();
+                MC = RTC.Minute.ToString();
+                SC = currentSecond.ToString();
+                Time = H + ":" + M;
+                Console.WriteLine(Time);
+            }
+        }
+    }
+    public static void Coms()
+    {
+        Console.WriteLine("\n#Info: Os Info");
+
+        Console.WriteLine("\n#Time: Says Time");
+        Console.WriteLine("\n#Clock: Clock");
+
+        Console.WriteLine("\n#PowerOff: Turns off");
+    }
 
 }
