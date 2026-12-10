@@ -1,6 +1,6 @@
 using System;
 using Sys = Cosmos.Kernel.System;
-using Cosmos.HAL;
+using Cosmos.Kernel.HAL;
 
 namespace Termos;
 

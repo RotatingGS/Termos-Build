@@ -2,33 +2,6 @@
   "version": 4,
   "targets": {
     "net10.0": {
-      "Cosmos.Build.Analyzer.Patcher/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Build.Analyzer.Patcher.CodeFixes": "3.0.100",
-          "_Cosmos.Build.Analyzer.Patcher": "3.0.100"
-        },
-        "compile": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.dll": {}
-        },
-        "runtime": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.dll": {}
-        }
-      },
-      "Cosmos.Build.Analyzer.Patcher.CodeFixes/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.CodeAnalysis.CSharp.Workspaces": "4.14.0",
-          "Microsoft.CodeAnalysis.Common": "4.14.0",
-          "_Cosmos.Build.Analyzer.Patcher": "3.0.100"
-        },
-        "compile": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.CodeFixes.dll": {}
-        },
-        "runtime": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.CodeFixes.dll": {}
-        }
-      },
       "Cosmos.Build.API/3.0.100": {
         "type": "package",
         "compile": {
@@ -74,30 +47,6 @@
         "build": {
           "build/Cosmos.Build.Patcher.props": {},
           "build/Cosmos.Build.Patcher.targets": {}
-        }
-      },
-      "Cosmos.Kernel/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Kernel.Boot.Limine": "3.0.100",
-          "Cosmos.Kernel.Core": "3.0.100",
-          "Cosmos.Kernel.Drivers": "3.0.100",
-          "Cosmos.Kernel.HAL": "3.0.100",
-          "Cosmos.Kernel.Plugs": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "build": {
-          "build/Cosmos.Kernel.props": {}
-        },
-        "runtimeTargets": {
-          "runtimes/linux-arm64/lib/net10.0/Cosmos.Kernel.dll": {
-            "assetType": "runtime",
-            "rid": "linux-arm64"
-          },
-          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.dll": {
-            "assetType": "runtime",
-            "rid": "linux-x64"
-          }
         }
       },
       "Cosmos.Kernel.Boot.Limine/3.0.100": {
@@ -152,19 +101,6 @@
           "lib/net10.0/Cosmos.Kernel.Debug.dll": {}
         }
       },
-      "Cosmos.Kernel.Drivers/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Kernel.HAL": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "compile": {
-          "lib/net10.0/Cosmos.Kernel.Drivers.dll": {}
-        },
-        "runtime": {
-          "lib/net10.0/Cosmos.Kernel.Drivers.dll": {}
-        }
-      },
       "Cosmos.Kernel.HAL/3.0.100": {
         "type": "package",
         "dependencies": {
@@ -212,28 +148,6 @@
           "build/Cosmos.Kernel.Native.X64.props": {}
         }
       },
-      "Cosmos.Kernel.Plugs/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Build.API": "3.0.100",
-          "Cosmos.Kernel.Core": "3.0.100",
-          "Cosmos.Kernel.HAL.X64": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "build": {
-          "build/Cosmos.Kernel.Plugs.props": {}
-        },
-        "runtimeTargets": {
-          "runtimes/linux-arm64/lib/net10.0/Cosmos.Kernel.Plugs.dll": {
-            "assetType": "runtime",
-            "rid": "linux-arm64"
-          },
-          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.Plugs.dll": {
-            "assetType": "runtime",
-            "rid": "linux-x64"
-          }
-        }
-      },
       "Cosmos.Kernel.SourceGenerators/3.0.100": {
         "type": "package",
         "compile": {
@@ -265,15 +179,6 @@
             "assetType": "runtime",
             "rid": "linux-x64"
           }
-        }
-      },
-      "Humanizer.Core/2.14.1": {
-        "type": "package",
-        "compile": {
-          "lib/net6.0/_._": {}
-        },
-        "runtime": {
-          "lib/net6.0/Humanizer.dll": {}
         }
       },
       "Microsoft.CodeAnalysis.Analyzers/3.11.0": {
@@ -398,128 +303,6 @@
           }
         }
       },
-      "Microsoft.CodeAnalysis.CSharp.Workspaces/4.14.0": {
-        "type": "package",
-        "dependencies": {
-          "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
-          "Microsoft.CodeAnalysis.CSharp": "[4.14.0]",
-          "Microsoft.CodeAnalysis.Common": "[4.14.0]",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "[4.14.0]",
-          "System.Composition": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "resource": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "cs"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pl"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "tr"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hans"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hant"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Workspaces.Common/4.14.0": {
-        "type": "package",
-        "dependencies": {
-          "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
-          "Microsoft.CodeAnalysis.Common": "[4.14.0]",
-          "System.Composition": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "resource": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "cs"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pl"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "tr"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hans"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hant"
-          }
-        }
-      },
       "Microsoft.NET.ILLink.Tasks/10.0.14": {
         "type": "package",
         "build": {
@@ -557,96 +340,6 @@
           }
         }
       },
-      "System.Composition/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Convention": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0",
-          "System.Composition.TypedParts": "9.0.0"
-        },
-        "compile": {
-          "lib/netcoreapp2.0/_._": {}
-        },
-        "runtime": {
-          "lib/netcoreapp2.0/_._": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.AttributedModel/9.0.0": {
-        "type": "package",
-        "compile": {
-          "lib/net9.0/System.Composition.AttributedModel.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.AttributedModel.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Convention/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.Convention.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Convention.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Hosting/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.Runtime": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.Hosting.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Hosting.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Runtime/9.0.0": {
-        "type": "package",
-        "compile": {
-          "lib/net9.0/System.Composition.Runtime.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Runtime.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.TypedParts/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.TypedParts.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.TypedParts.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
       "_Cosmos.Build.Analyzer.Patcher/3.0.100": {
         "type": "package",
         "dependencies": {
@@ -662,33 +355,6 @@
       }
     },
     "net10.0/linux-x64": {
-      "Cosmos.Build.Analyzer.Patcher/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Build.Analyzer.Patcher.CodeFixes": "3.0.100",
-          "_Cosmos.Build.Analyzer.Patcher": "3.0.100"
-        },
-        "compile": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.dll": {}
-        },
-        "runtime": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.dll": {}
-        }
-      },
-      "Cosmos.Build.Analyzer.Patcher.CodeFixes/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.CodeAnalysis.CSharp.Workspaces": "4.14.0",
-          "Microsoft.CodeAnalysis.Common": "4.14.0",
-          "_Cosmos.Build.Analyzer.Patcher": "3.0.100"
-        },
-        "compile": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.CodeFixes.dll": {}
-        },
-        "runtime": {
-          "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.CodeFixes.dll": {}
-        }
-      },
       "Cosmos.Build.API/3.0.100": {
         "type": "package",
         "compile": {
@@ -736,23 +402,6 @@
           "build/Cosmos.Build.Patcher.targets": {}
         }
       },
-      "Cosmos.Kernel/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Kernel.Boot.Limine": "3.0.100",
-          "Cosmos.Kernel.Core": "3.0.100",
-          "Cosmos.Kernel.Drivers": "3.0.100",
-          "Cosmos.Kernel.HAL": "3.0.100",
-          "Cosmos.Kernel.Plugs": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "runtime": {
-          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.dll": {}
-        },
-        "build": {
-          "build/Cosmos.Kernel.props": {}
-        }
-      },
       "Cosmos.Kernel.Boot.Limine/3.0.100": {
         "type": "package",
         "compile": {
@@ -798,19 +447,6 @@
           "lib/net10.0/Cosmos.Kernel.Debug.dll": {}
         }
       },
-      "Cosmos.Kernel.Drivers/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Kernel.HAL": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "compile": {
-          "lib/net10.0/Cosmos.Kernel.Drivers.dll": {}
-        },
-        "runtime": {
-          "lib/net10.0/Cosmos.Kernel.Drivers.dll": {}
-        }
-      },
       "Cosmos.Kernel.HAL/3.0.100": {
         "type": "package",
         "dependencies": {
@@ -851,21 +487,6 @@
           "build/Cosmos.Kernel.Native.X64.props": {}
         }
       },
-      "Cosmos.Kernel.Plugs/3.0.100": {
-        "type": "package",
-        "dependencies": {
-          "Cosmos.Build.API": "3.0.100",
-          "Cosmos.Kernel.Core": "3.0.100",
-          "Cosmos.Kernel.HAL.X64": "3.0.100",
-          "Cosmos.Kernel.System": "3.0.100"
-        },
-        "runtime": {
-          "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.Plugs.dll": {}
-        },
-        "build": {
-          "build/Cosmos.Kernel.Plugs.props": {}
-        }
-      },
       "Cosmos.Kernel.SourceGenerators/3.0.100": {
         "type": "package",
         "compile": {
@@ -890,15 +511,6 @@
         },
         "build": {
           "build/Cosmos.Kernel.System.props": {}
-        }
-      },
-      "Humanizer.Core/2.14.1": {
-        "type": "package",
-        "compile": {
-          "lib/net6.0/_._": {}
-        },
-        "runtime": {
-          "lib/net6.0/Humanizer.dll": {}
         }
       },
       "Microsoft.CodeAnalysis.Analyzers/3.11.0": {
@@ -1023,128 +635,6 @@
           }
         }
       },
-      "Microsoft.CodeAnalysis.CSharp.Workspaces/4.14.0": {
-        "type": "package",
-        "dependencies": {
-          "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
-          "Microsoft.CodeAnalysis.CSharp": "[4.14.0]",
-          "Microsoft.CodeAnalysis.Common": "[4.14.0]",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "[4.14.0]",
-          "System.Composition": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "resource": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "cs"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pl"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "tr"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hans"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hant"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Workspaces.Common/4.14.0": {
-        "type": "package",
-        "dependencies": {
-          "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
-          "Microsoft.CodeAnalysis.Common": "[4.14.0]",
-          "System.Composition": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll": {
-            "related": ".pdb"
-          }
-        },
-        "resource": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "cs"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pl"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pt-BR"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "tr"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hans"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hant"
-          }
-        }
-      },
       "Microsoft.NET.ILLink.Tasks/10.0.14": {
         "type": "package",
         "build": {
@@ -1182,96 +672,6 @@
           }
         }
       },
-      "System.Composition/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Convention": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0",
-          "System.Composition.TypedParts": "9.0.0"
-        },
-        "compile": {
-          "lib/netcoreapp2.0/_._": {}
-        },
-        "runtime": {
-          "lib/netcoreapp2.0/_._": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.AttributedModel/9.0.0": {
-        "type": "package",
-        "compile": {
-          "lib/net9.0/System.Composition.AttributedModel.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.AttributedModel.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Convention/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.Convention.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Convention.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Hosting/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.Runtime": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.Hosting.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Hosting.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.Runtime/9.0.0": {
-        "type": "package",
-        "compile": {
-          "lib/net9.0/System.Composition.Runtime.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.Runtime.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Composition.TypedParts/9.0.0": {
-        "type": "package",
-        "dependencies": {
-          "System.Composition.AttributedModel": "9.0.0",
-          "System.Composition.Hosting": "9.0.0",
-          "System.Composition.Runtime": "9.0.0"
-        },
-        "compile": {
-          "lib/net9.0/System.Composition.TypedParts.dll": {}
-        },
-        "runtime": {
-          "lib/net9.0/System.Composition.TypedParts.dll": {}
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
       "_Cosmos.Build.Analyzer.Patcher/3.0.100": {
         "type": "package",
         "dependencies": {
@@ -1288,31 +688,6 @@
     }
   },
   "libraries": {
-    "Cosmos.Build.Analyzer.Patcher/3.0.100": {
-      "sha512": "Iu3G8xt2VGrmgO7orcKZUaLozFPMnV6RnSX+8qQP6P8bX9R0RYPI446zQeWbr9gts+yQZVjC+9uVm4qGNjIr3w==",
-      "type": "package",
-      "path": "cosmos.build.analyzer.patcher/3.0.100",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "analyzers/dotnet/cs/Cosmos.Build.API.dll",
-        "cosmos.build.analyzer.patcher.3.0.100.nupkg.sha512",
-        "cosmos.build.analyzer.patcher.nuspec",
-        "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.dll"
-      ]
-    },
-    "Cosmos.Build.Analyzer.Patcher.CodeFixes/3.0.100": {
-      "sha512": "xBjfwaNN8UbP2x8VxMkaGjR2h06DGsdMp8jSd5KYEMRT7CNVtDAtuPw065wTyaLjCCCDbdKZQni/7oJpbz5l3A==",
-      "type": "package",
-      "path": "cosmos.build.analyzer.patcher.codefixes/3.0.100",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "cosmos.build.analyzer.patcher.codefixes.3.0.100.nupkg.sha512",
-        "cosmos.build.analyzer.patcher.codefixes.nuspec",
-        "lib/netstandard2.0/Cosmos.Build.Analyzer.Patcher.CodeFixes.dll"
-      ]
-    },
     "Cosmos.Build.API/3.0.100": {
       "sha512": "aHuZuANGNnpyCz+Jc6u9Q+TNnxui5cku+5GnJd7et/sMt3QOqxuIncoMkLgbnEccS3gstCw9a8SXtqCj94QG4g==",
       "type": "package",
@@ -1454,24 +829,6 @@
         "tasks/net10.0/zh-Hans/Spectre.Console.Cli.resources.dll"
       ]
     },
-    "Cosmos.Kernel/3.0.100": {
-      "sha512": "L0/afT9F5NDBbeanOvfDbimKinMD2vXau40KGm6YSGQxaj1sP/Rjxonw9I34FhfP/B1oNdXtuVAOUWZH/USDTw==",
-      "type": "package",
-      "path": "cosmos.kernel/3.0.100",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "build/Bootstrap/RhGetKnobValues.c",
-        "build/Bootstrap/kmain.c",
-        "build/Bootstrap/kmain.h",
-        "build/Bootstrap/kmain_version.h",
-        "build/Cosmos.Kernel.props",
-        "cosmos.kernel.3.0.100.nupkg.sha512",
-        "cosmos.kernel.nuspec",
-        "runtimes/linux-arm64/lib/net10.0/Cosmos.Kernel.dll",
-        "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.dll"
-      ]
-    },
     "Cosmos.Kernel.Boot.Limine/3.0.100": {
       "sha512": "fKEu+LAQnUVCQTANL7nYLo2w2sOtlr/byE7wSDyt028Vb/KYWFa/X3cS3yCHAnwE/acehKxed+VXXyU+/3i5Bg==",
       "type": "package",
@@ -1522,18 +879,6 @@
         "cosmos.kernel.debug.3.0.100.nupkg.sha512",
         "cosmos.kernel.debug.nuspec",
         "lib/net10.0/Cosmos.Kernel.Debug.dll"
-      ]
-    },
-    "Cosmos.Kernel.Drivers/3.0.100": {
-      "sha512": "72Kb93zPbrwLQmtxi1QX46+0mAL9dxlf0xBfyaY/u+hgx3/M6lNqrVTO0w2puhHBBYfboUSWpFPgZ8uR1aMmRw==",
-      "type": "package",
-      "path": "cosmos.kernel.drivers/3.0.100",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "cosmos.kernel.drivers.3.0.100.nupkg.sha512",
-        "cosmos.kernel.drivers.nuspec",
-        "lib/net10.0/Cosmos.Kernel.Drivers.dll"
       ]
     },
     "Cosmos.Kernel.HAL/3.0.100": {
@@ -1673,20 +1018,6 @@
         "cosmos.kernel.native.x64.nuspec"
       ]
     },
-    "Cosmos.Kernel.Plugs/3.0.100": {
-      "sha512": "enZbGsXyX5fqSonl/ZDp6bXkw4Vs9OpLxMsD4cFEkou+tdKmSF5pdHth656x9fus6C7Snrzs0nfOd/W9XJymFQ==",
-      "type": "package",
-      "path": "cosmos.kernel.plugs/3.0.100",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "build/Cosmos.Kernel.Plugs.props",
-        "cosmos.kernel.plugs.3.0.100.nupkg.sha512",
-        "cosmos.kernel.plugs.nuspec",
-        "runtimes/linux-arm64/lib/net10.0/Cosmos.Kernel.Plugs.dll",
-        "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.Plugs.dll"
-      ]
-    },
     "Cosmos.Kernel.SourceGenerators/3.0.100": {
       "sha512": "79I+zMOGeiry40xH1unJqFydp5dnwuO/GACAmHwncrlLAZ3oBpspcBdorqNKK1n6OI98/bW9/UunKkNOx9uxKA==",
       "type": "package",
@@ -1715,21 +1046,6 @@
         "cosmos.kernel.system.nuspec",
         "runtimes/linux-arm64/lib/net10.0/Cosmos.Kernel.System.dll",
         "runtimes/linux-x64/lib/net10.0/Cosmos.Kernel.System.dll"
-      ]
-    },
-    "Humanizer.Core/2.14.1": {
-      "sha512": "lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
-      "type": "package",
-      "path": "humanizer.core/2.14.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "humanizer.core.2.14.1.nupkg.sha512",
-        "humanizer.core.nuspec",
-        "lib/net6.0/Humanizer.dll",
-        "lib/netstandard1.0/Humanizer.dll",
-        "lib/netstandard2.0/Humanizer.dll",
-        "logo.png"
       ]
     },
     "Microsoft.CodeAnalysis.Analyzers/3.11.0": {
@@ -2550,122 +1866,6 @@
         "microsoft.codeanalysis.csharp.nuspec"
       ]
     },
-    "Microsoft.CodeAnalysis.CSharp.Workspaces/4.14.0": {
-      "sha512": "QkgCEM4qJo6gdtblXtNgHqtykS61fxW+820hx5JN6n9DD4mQtqNB+6fPeJ3GQWg6jkkGz6oG9yZq7H3Gf0zwYw==",
-      "type": "package",
-      "path": "microsoft.codeanalysis.csharp.workspaces/4.14.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "ThirdPartyNotices.rtf",
-        "lib/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll",
-        "lib/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.pdb",
-        "lib/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll",
-        "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.pdb",
-        "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll",
-        "lib/netstandard2.0/Microsoft.CodeAnalysis.CSharp.Workspaces.pdb",
-        "lib/netstandard2.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "lib/netstandard2.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll",
-        "microsoft.codeanalysis.csharp.workspaces.4.14.0.nupkg.sha512",
-        "microsoft.codeanalysis.csharp.workspaces.nuspec"
-      ]
-    },
-    "Microsoft.CodeAnalysis.Workspaces.Common/4.14.0": {
-      "sha512": "wNVK9JrqjqDC/WgBUFV6henDfrW87NPfo98nzah/+M/G1D6sBOPtXwqce3UQNn+6AjTnmkHYN1WV9XmTlPemTw==",
-      "type": "package",
-      "path": "microsoft.codeanalysis.workspaces.common/4.14.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "ThirdPartyNotices.rtf",
-        "lib/net8.0/Microsoft.CodeAnalysis.Workspaces.dll",
-        "lib/net8.0/Microsoft.CodeAnalysis.Workspaces.pdb",
-        "lib/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll",
-        "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.pdb",
-        "lib/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/Microsoft.CodeAnalysis.Workspaces.dll",
-        "lib/netstandard2.0/Microsoft.CodeAnalysis.Workspaces.pdb",
-        "lib/netstandard2.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "lib/netstandard2.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll",
-        "microsoft.codeanalysis.workspaces.common.4.14.0.nupkg.sha512",
-        "microsoft.codeanalysis.workspaces.common.nuspec"
-      ]
-    },
     "Microsoft.NET.ILLink.Tasks/10.0.14": {
       "sha512": "YlTamXppEQls6DYWt7RdUuwWDb0lyw/vXCaGeQpLCpsLmfwGuCkOz/vIGgMTV7ECsJcavkCOkxZXv9s8rdAHkQ==",
       "type": "package",
@@ -2743,149 +1943,6 @@
         "mono.cecil.nuspec"
       ]
     },
-    "System.Composition/9.0.0": {
-      "sha512": "3Djj70fFTraOarSKmRnmRy/zm4YurICm+kiCtI0dYRqGJnLX6nJ+G3WYuFJ173cAPax/gh96REcbNiVqcrypFQ==",
-      "type": "package",
-      "path": "system.composition/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.targets",
-        "lib/net461/_._",
-        "lib/netcoreapp2.0/_._",
-        "lib/netstandard2.0/_._",
-        "system.composition.9.0.0.nupkg.sha512",
-        "system.composition.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Composition.AttributedModel/9.0.0": {
-      "sha512": "iri00l/zIX9g4lHMY+Nz0qV1n40+jFYAmgsaiNn16xvt2RDwlqByNG4wgblagnDYxm3YSQQ0jLlC/7Xlk9CzyA==",
-      "type": "package",
-      "path": "system.composition.attributedmodel/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.AttributedModel.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.AttributedModel.targets",
-        "lib/net462/System.Composition.AttributedModel.dll",
-        "lib/net8.0/System.Composition.AttributedModel.dll",
-        "lib/net9.0/System.Composition.AttributedModel.dll",
-        "lib/netstandard2.0/System.Composition.AttributedModel.dll",
-        "system.composition.attributedmodel.9.0.0.nupkg.sha512",
-        "system.composition.attributedmodel.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Composition.Convention/9.0.0": {
-      "sha512": "+vuqVP6xpi582XIjJi6OCsIxuoTZfR0M7WWufk3uGDeCl3wGW6KnpylUJ3iiXdPByPE0vR5TjJgR6hDLez4FQg==",
-      "type": "package",
-      "path": "system.composition.convention/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.Convention.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.Convention.targets",
-        "lib/net462/System.Composition.Convention.dll",
-        "lib/net8.0/System.Composition.Convention.dll",
-        "lib/net9.0/System.Composition.Convention.dll",
-        "lib/netstandard2.0/System.Composition.Convention.dll",
-        "system.composition.convention.9.0.0.nupkg.sha512",
-        "system.composition.convention.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Composition.Hosting/9.0.0": {
-      "sha512": "OFqSeFeJYr7kHxDfaViGM1ymk7d4JxK//VSoNF9Ux0gpqkLsauDZpu89kTHHNdCWfSljbFcvAafGyBoY094btQ==",
-      "type": "package",
-      "path": "system.composition.hosting/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.Hosting.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.Hosting.targets",
-        "lib/net462/System.Composition.Hosting.dll",
-        "lib/net8.0/System.Composition.Hosting.dll",
-        "lib/net9.0/System.Composition.Hosting.dll",
-        "lib/netstandard2.0/System.Composition.Hosting.dll",
-        "system.composition.hosting.9.0.0.nupkg.sha512",
-        "system.composition.hosting.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Composition.Runtime/9.0.0": {
-      "sha512": "w1HOlQY1zsOWYussjFGZCEYF2UZXgvoYnS94NIu2CBnAGMbXFAX8PY8c92KwUItPmowal68jnVLBCzdrWLeEKA==",
-      "type": "package",
-      "path": "system.composition.runtime/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.Runtime.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.Runtime.targets",
-        "lib/net462/System.Composition.Runtime.dll",
-        "lib/net8.0/System.Composition.Runtime.dll",
-        "lib/net9.0/System.Composition.Runtime.dll",
-        "lib/netstandard2.0/System.Composition.Runtime.dll",
-        "system.composition.runtime.9.0.0.nupkg.sha512",
-        "system.composition.runtime.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Composition.TypedParts/9.0.0": {
-      "sha512": "aRZlojCCGEHDKqh43jaDgaVpYETsgd7Nx4g1zwLKMtv4iTo0627715ajEFNpEEBTgLmvZuv8K0EVxc3sM4NWJA==",
-      "type": "package",
-      "path": "system.composition.typedparts/9.0.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Composition.TypedParts.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Composition.TypedParts.targets",
-        "lib/net462/System.Composition.TypedParts.dll",
-        "lib/net8.0/System.Composition.TypedParts.dll",
-        "lib/net9.0/System.Composition.TypedParts.dll",
-        "lib/netstandard2.0/System.Composition.TypedParts.dll",
-        "system.composition.typedparts.9.0.0.nupkg.sha512",
-        "system.composition.typedparts.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
     "_Cosmos.Build.Analyzer.Patcher/3.0.100": {
       "sha512": "Iu3G8xt2VGrmgO7orcKZUaLozFPMnV6RnSX+8qQP6P8bX9R0RYPI446zQeWbr9gts+yQZVjC+9uVm4qGNjIr3w==",
       "type": "package",
@@ -2902,19 +1959,20 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Cosmos.Build >= 3.0.*",
       "Cosmos.Build.Analyzer.Patcher >= 3.0.100",
       "Cosmos.Build.Asm >= 3.0.100",
       "Cosmos.Build.CC >= 3.0.100",
       "Cosmos.Build.Common >= 3.0.100",
       "Cosmos.Build.Ilc >= 3.0.100",
       "Cosmos.Build.Patcher >= 3.0.100",
-      "Cosmos.Kernel >= 3.0.100",
       "Cosmos.Kernel.Core.X64 >= 3.0.100",
+      "Cosmos.Kernel.HAL >= 3.0.*",
       "Cosmos.Kernel.HAL.X64 >= 3.0.100",
       "Cosmos.Kernel.Native.MultiArch >= 3.0.100",
       "Cosmos.Kernel.Native.X64 >= 3.0.100",
       "Cosmos.Kernel.SourceGenerators >= 3.0.100",
-      "Cosmos.Kernel.System >= 3.0.100",
+      "Cosmos.Kernel.System >= 3.0.*",
       "Microsoft.NET.ILLink.Tasks >= 10.0.14"
     ]
   },
@@ -2964,6 +2022,10 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "Cosmos.Build": {
+            "target": "Package",
+            "version": "[3.0.*, )"
+          },
           "Cosmos.Build.Analyzer.Patcher": {
             "target": "Package",
             "version": "[3.0.100, )"
@@ -2988,13 +2050,13 @@
             "target": "Package",
             "version": "[3.0.100, )"
           },
-          "Cosmos.Kernel": {
-            "target": "Package",
-            "version": "[3.0.100, )"
-          },
           "Cosmos.Kernel.Core.X64": {
             "target": "Package",
             "version": "[3.0.100, )"
+          },
+          "Cosmos.Kernel.HAL": {
+            "target": "Package",
+            "version": "[3.0.*, )"
           },
           "Cosmos.Kernel.HAL.X64": {
             "target": "Package",
@@ -3014,7 +2076,7 @@
           },
           "Cosmos.Kernel.System": {
             "target": "Package",
-            "version": "[3.0.100, )"
+            "version": "[3.0.*, )"
           },
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
@@ -3346,10 +2408,14 @@
   },
   "logs": [
     {
-      "code": "Undefined",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "An invalid cache entry was found for URL 'https://api.nuget.org/v3-flatcontainer/_cosmos.build.analyzer.patcher/3.0.100/_cosmos.build.analyzer.patcher.3.0.100.nupkg' and will be replaced.\nThe nupkg at 'https://api.nuget.org/v3-flatcontainer/_cosmos.build.analyzer.patcher/3.0.100/_cosmos.build.analyzer.patcher.3.0.100.nupkg' is not valid.\n  Expected package _Cosmos.Build.Analyzer.Patcher 3.0.100, but got package Cosmos.Build.Analyzer.Patcher 3.0.100"
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Cosmos.Build. No packages exist with this id in source(s): nuget.org",
+      "libraryId": "Cosmos.Build",
+      "targetGraphs": [
+        "net10.0",
+        "net10.0/linux-x64"
+      ]
     }
   ]
 }

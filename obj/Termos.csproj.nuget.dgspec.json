@@ -47,6 +47,10 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "Cosmos.Build": {
+              "target": "Package",
+              "version": "[3.0.*, )"
+            },
             "Cosmos.Build.Analyzer.Patcher": {
               "target": "Package",
               "version": "[3.0.100, )"
@@ -71,13 +75,13 @@
               "target": "Package",
               "version": "[3.0.100, )"
             },
-            "Cosmos.Kernel": {
-              "target": "Package",
-              "version": "[3.0.100, )"
-            },
             "Cosmos.Kernel.Core.X64": {
               "target": "Package",
               "version": "[3.0.100, )"
+            },
+            "Cosmos.Kernel.HAL": {
+              "target": "Package",
+              "version": "[3.0.*, )"
             },
             "Cosmos.Kernel.HAL.X64": {
               "target": "Package",
@@ -97,7 +101,7 @@
             },
             "Cosmos.Kernel.System": {
               "target": "Package",
-              "version": "[3.0.100, )"
+              "version": "[3.0.*, )"
             },
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
