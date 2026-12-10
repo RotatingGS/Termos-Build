@@ -79,19 +79,19 @@ public class Kernel : Sys.Kernel
         string MC = RTC.Minute.ToString();
         string SC = RTC.Second.ToString();
 
-        string Time = H + ":" + M;
+        string Time = HC + ":" + MC;
 
         Console.WriteLine(Time);
         while (true)
         {
-            string SC2 = currentSecond.ToString();
+            string SC2 = RTC.Second.ToString();
             if (SC != SC2)
             {
                 Console.Clear();
                 HC = RTC.Hour.ToString();
                 MC = RTC.Minute.ToString();
-                SC = currentSecond.ToString();
-                Time = H + ":" + M;
+                SC = RTC.Second.ToString();
+                Time = HC + ":" + MC;
                 Console.WriteLine(Time);
             }
         }
