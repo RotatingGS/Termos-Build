@@ -142,7 +142,7 @@ public class Kernel : Sys.Kernel
     public static void Read(string mf)
     {
         string fileR = @"0:\" + mf;
-        string rtxt = fileR.ReadAllText();
+        string rtxt = File.ReadAllText(fileR);
         Console.WriteLine(rtxt);
     }
 
