@@ -1,6 +1,11 @@
 using System;
 using Sys = Cosmos.Kernel.System;
 using Cosmos.Kernel.HAL;
+using Cosmos.System.FileSystem;
+using Cosmos.System.FileSystem.VFS;
+using System.IO;
+using System.Net.Security;
+
 
 namespace Termos;
 
@@ -9,8 +14,13 @@ namespace Termos;
 /// </summary>
 public class Kernel : Sys.Kernel
 {
+    private CosmosVFS fs;
+
     protected override void BeforeRun()
     {
+        fs = new CosmosVFS();
+        VFSManager.RegisterVFS(fs);
+
         Console.Clear();
         Console.ForegroundColor = ConsoleColor.Green;
         Logo();
@@ -18,6 +28,8 @@ public class Kernel : Sys.Kernel
 
     protected override void Run()
     {
+        string read = "#READ";
+        string make = "#CREATE";
         string InputS = Console.ReadLine();
         String InputS2 = InputS.ToUpper();
         if (InputS2 == "#INFO")
@@ -47,6 +59,16 @@ public class Kernel : Sys.Kernel
         if (InputS2 == "#SKADO")
         {
             Skado();
+        }
+        if (InputS2.Contains(make))
+        {
+            string NameF = InputS2.Replace(make, "");
+            Makethefile(NameF);
+        }
+        if (InputS2.Contains(read))
+        {
+            string NameR = InputS2.Replace(read, "");
+            Read(NameR);
         }
     }
     public static void Logo()
@@ -114,6 +136,16 @@ public class Kernel : Sys.Kernel
     public static void Skado()
     {
         Console.WriteLine("\n#Skado\n");
+    }
+    public static void Makethefile(string fm)
+    {
+        File.Create(@"0:\" + fm).Close();
+    }
+    public static void Read(string mf)
+    {
+        string fileR = @"0:\" + mf;
+        string rtxt = fileR.ReadAllText();
+        Console.WriteLine(rtxt);
     }
 
 }
