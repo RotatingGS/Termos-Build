@@ -4,8 +4,6 @@ using Cosmos.Kernel.HAL;
 using Cosmos.System.FileSystem;
 using Cosmos.System.FileSystem.VFS;
 using System.IO;
-using System.Net.Security;
-
 
 namespace Termos;
 
