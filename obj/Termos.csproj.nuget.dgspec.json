@@ -73,7 +73,7 @@
             },
             "Cosmos.Kernel": {
               "target": "Package",
-              "version": "[3.0.*, )"
+              "version": "[3.0.100, )"
             },
             "Cosmos.Kernel.Core.X64": {
               "target": "Package",
@@ -97,7 +97,7 @@
             },
             "Cosmos.Kernel.System": {
               "target": "Package",
-              "version": "[3.0.*, )"
+              "version": "[3.0.100, )"
             },
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
