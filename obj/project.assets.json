@@ -2113,13 +2113,13 @@
       "Cosmos.Build.Common >= 3.0.100",
       "Cosmos.Build.Ilc >= 3.0.100",
       "Cosmos.Build.Patcher >= 3.0.100",
-      "Cosmos.Kernel >= 3.0.*",
+      "Cosmos.Kernel >= 3.0.100",
       "Cosmos.Kernel.Core.X64 >= 3.0.100",
       "Cosmos.Kernel.HAL.X64 >= 3.0.100",
       "Cosmos.Kernel.Native.MultiArch >= 3.0.100",
       "Cosmos.Kernel.Native.X64 >= 3.0.100",
       "Cosmos.Kernel.SourceGenerators >= 3.0.100",
-      "Cosmos.Kernel.System >= 3.0.*",
+      "Cosmos.Kernel.System >= 3.0.100",
       "Microsoft.NET.ILLink.Tasks >= 10.0.14"
     ]
   },
@@ -2195,7 +2195,7 @@
           },
           "Cosmos.Kernel": {
             "target": "Package",
-            "version": "[3.0.*, )"
+            "version": "[3.0.100, )"
           },
           "Cosmos.Kernel.Core.X64": {
             "target": "Package",
@@ -2219,7 +2219,7 @@
           },
           "Cosmos.Kernel.System": {
             "target": "Package",
-            "version": "[3.0.*, )"
+            "version": "[3.0.100, )"
           },
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",

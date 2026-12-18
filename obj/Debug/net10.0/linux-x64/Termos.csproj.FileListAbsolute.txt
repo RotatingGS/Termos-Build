@@ -1,3 +1,9 @@
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.csproj.AssemblyReference.cache
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.AssemblyInfoInputs.cache
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.AssemblyInfo.cs
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.csproj.CoreCompileInputs.cache
+/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.sourcelink.json
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/Termos
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/Termos.deps.json
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/Termos.runtimeconfig.json
@@ -235,12 +241,6 @@
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/libhostpolicy.so
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/libmscordaccore.so
 /workspaces/Termos-Build/bin/Debug/net10.0/linux-x64/libmscordbi.so
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.csproj.AssemblyReference.cache
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.GeneratedMSBuildEditorConfig.editorconfig
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.AssemblyInfoInputs.cache
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.AssemblyInfo.cs
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.csproj.CoreCompileInputs.cache
-/workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.sourcelink.json
 /workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.csproj.Up2Date
 /workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/Termos.dll
 /workspaces/Termos-Build/obj/Debug/net10.0/linux-x64/refint/Termos.dll
