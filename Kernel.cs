@@ -36,6 +36,7 @@ public class Kernel : Sys.Kernel
             string Colb = "#BC ";
             string delete = "#DEL ";
             string write = "#AW ";
+			string dis = "#SHOW ";
             string InputS = Console.ReadLine();
             String InputS2 = InputS.ToUpper();
             log(InputS);
@@ -125,7 +126,7 @@ public class Kernel : Sys.Kernel
             }
             if (InputS2.Contains(write))
             {
-                string NameWs = InputS2.Replace(delete, "");
+                string NameWs = InputS2.Replace(write, "");
                 Del(NameWs);
             }
             if (InputS2 == "#OPENDATA-KEYTEST")
@@ -133,6 +134,11 @@ public class Kernel : Sys.Kernel
                 But = true;
                 Cln();
                 DEFU();
+            }
+			if (InputS2.Contains(dis))
+            {
+                string img = InputS2.Replace(dis, "");
+                Rphot(img);
             }
         }
         else
@@ -451,6 +457,27 @@ public class Kernel : Sys.Kernel
     public static void Cln()
     {
         Console.Clear();
+    }
+	public static void Rphot(string im)
+    {
+        if (Directory.Exists(@"0:\"))
+        {
+            string fileRR = @"0:\" + im;
+            if (File.Exists(fileRR))
+            {
+               foreach(string line in File.ReadLines(fileRR))
+			   {
+				   string ClA = line.Replace("-", "▐▌");
+				   string CLAA = ClA.Replace("|", "[]");
+				   Console.WriteLine(CLAA);
+			   }
+
+            }
+        }
+        else
+        {
+            Console.WriteLine("Invaild File.");
+        }
     }
 }
 ////Up arrow
